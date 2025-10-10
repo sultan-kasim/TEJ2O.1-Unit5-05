@@ -17,7 +17,6 @@ basic.showIcon(IconNames.Happy)
 
 // when button A is pressed, show traffic light colors
 input.onButtonPressed(Button.A, function () {
-
     // green light
     strip.setPixelColor(3, neopixel.colors(NeoPixelColors.Green))
     strip.show()
@@ -39,6 +38,6 @@ input.onButtonPressed(Button.A, function () {
     strip.clear()
     strip.show()
 
-    // show a happy face when done
-    basic.showIcon(IconNames.Happy)
+    // show a smiley face when done
+    basic.showIcon(IconNames.Yes)
 })
