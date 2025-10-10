@@ -6,7 +6,8 @@
 */
 
 
-let strip = neopixel.create(DigitalPin.P16, 4, NeoPixelMode.RGB)
+let strip: neopixel.Strip = null
+strip = neopixel.create(DigitalPin.P16, 4, NeoPixelMode.RGB)
 
 // turn all lights off
 strip.clear()
@@ -38,6 +39,6 @@ input.onButtonPressed(Button.A, function () {
     strip.clear()
     strip.show()
 
-    // show a smiley face when done
+    // show a checkmark when done
     basic.showIcon(IconNames.Yes)
 })
